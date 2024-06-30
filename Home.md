@@ -1,12 +1,14 @@
 # Welcome to the AI-VTube.NET wiki!
 
-### Application Flow:
+## Application Flow:
 [Overview](https://github.com/tdorey00/AI-VTube.NET/wiki/Application-Flow)
 
-### Message Processing
+## Message Processing
 // Link here
 
+## Livestream Platform Integration
 ### Twtich Integration
-// Link here
+[TwitchLib API](https://github.com/TwitchLib/TwitchLib)<br>
+Supported Features
 
-### External Add-ons
+## External Add-ons
